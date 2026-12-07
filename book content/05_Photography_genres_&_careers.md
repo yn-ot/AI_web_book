@@ -90,7 +90,7 @@ Higher education places sustained project development within a wider artistic an
 
 A working life in photography may combine assignments with personal projects, teaching, licensing or print sales. Staff employment, freelance work and running a studio involve different degrees of autonomy and financial exposure. Related careers in retouching, picture editing, printing, curating and archiving draw on photographic knowledge while often requiring additional specialist experience. The profession is therefore broader than the role of the person releasing the shutter.
 
-For freelance photographers, the visible assignment is only part of the work. Research, preparation, travel, selection, editing and administration all consume time. An agreement about the finished images also concerns how they will be used, where they will appear and for how long. A portfolio communicates visual ability, while reliable estimates, communication and delivery make that ability usable within another person's project. Reputation develops through both kinds of evidence.
+For freelance photographers, the visible assignment is only part of the work. Research, preparation, travel, selection, editing and administration all consume time. An agreement about the finished images also concerns how they will be used, where they will appear and for how long. In Switzerland, SIYU publishes guidance on estimating fees for photographic assignments. [24](#ref-24) A portfolio communicates visual ability, while reliable estimates, communication and delivery make that ability usable within another person's project. Reputation develops through both kinds of evidence.
 
 ## Switzerland as a photographic environment
 
@@ -131,7 +131,7 @@ The same survey recorded sources of inspiration (Figure 3). Neither chart measur
 
 ![Sources of inspiration in Picfair's 2024 survey: outdoors 76%, online sources 60%, books and magazines 40%, galleries 25%. Responses overlap and do not measure publication frequency.](assets/05/inspiration-survey-2024.png)
 
-*Figure 3. Inspiration sources; online includes social media, blogs and websites. Responses overlap. Picfair (2024). [5](#ref-5)*
+*Figure 3. Sources of inspiration reported in Picfair's 2024 survey. Online sources include social media, blogs and websites. Responses overlap, and Picfair does not specify how many participants answered this question. [5](#ref-5)*
 
 A durable photographic record requires more than public visibility. The file uploaded to a platform is usually a distribution copy, separated from the original capture, editing history and supporting records. Preservation depends on maintaining those materials, their identification and their readability over time. Physical prints, negatives and transparencies bring their own conservation requirements. Photo Elysée's collection work makes these often hidden activities explicit through cataloguing, research, conservation and digitisation. A widely circulated image and a well-preserved photographic object therefore have different, if sometimes connected, histories. [18](#ref-18)
 
@@ -139,7 +139,7 @@ A durable photographic record requires more than public visibility. The file upl
 
 Photography competitions bring together artistic judgement, institutional priorities and public attention. Their categories help reveal what each organiser values. World Press Photo concentrates on professional photojournalism and documentary work, with requirements concerning professional status, captions and verification. Wildlife Photographer of the Year, organised by London's Natural History Museum, places photography in relation to the natural world and offers separate adult and young photographers' competitions. The subjects overlap with broader photographic culture, but the expectations surrounding evidence and ethical practice are specific to each programme. [4](#ref-4) [26](#ref-26)
 
-The Sony World Photography Awards covers a broader range of approaches through routes for individual images, series, students and young photographers. Its current names, Single Image and Series, replace the former Open and Professional labels. Swiss Press Photo recognises press photography within the Swiss media landscape. The Grand Prix Images Vevey has a different relationship to time: it supports the development of a proposed project, whose outcome is subsequently presented at the biennale. Recognition can therefore concern an existing photograph, a sustained body of work or the promise of work still to be made. [27](#ref-27) [28](#ref-28) [21](#ref-21)
+The Sony World Photography Awards covers a broader range of approaches through routes for individual images, series, students and young photographers. For the 2027 edition, the organiser renamed the Open competition Single Image and the Professional competition Series. Swiss Press Photo recognises press photography within the Swiss media landscape. The Grand Prix Images Vevey has a different relationship to time: it supports the development of a proposed project, whose outcome is subsequently presented at the biennale. Recognition can therefore concern an existing photograph, a sustained body of work or the promise of work still to be made. [27](#ref-27) [28](#ref-28) [21](#ref-21)
 
 Selection can lead to an exhibition, publication or new professional contacts, although its consequences vary. A jury's decision belongs to a particular brief and moment; it is one account of value within a field that also includes readers, clients, communities and future researchers. The photographs that sustain a career, enter a family history or become significant in an archive do not necessarily follow the same path. This diversity of purposes is part of what keeps photography open to different kinds of working life.
 
@@ -160,7 +160,7 @@ The sources below support the chapter's factual and technical discussion. Survey
 11. <a id="ref-11"></a>MoMA. [*Cindy Sherman: Untitled Film Stills, 1977–80*](https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/cindy-sherman-untitled-film-stills-1977-80/).
 12. <a id="ref-12"></a>Tate. [*Zanele Muholi: Exhibition Book*](https://shop.tate.org.uk/zanele-muholi-exhibition-book/24734.html). Institutional account of Muholi's photographic and activist practice.
 13. <a id="ref-13"></a>SDBB / CSFO, orientation.ch. [*Photographe CFC*](https://www.orientation.ch/web_file/getbb?id=28174&mime=application%2Fpdf&original_name=Photographe_CFC_223.pdf). Swiss vocational qualification and training routes.
-14. <a id="ref-14"></a>CEPV. [*Photographe à plein temps*](https://www.cepv.ch/formation/cfc-photographe-apprentissage-ecole-art/). Programme length and professional placement; programme information carried forward from the source consulted on 26 November 2026 (the page returned an access restriction during this revision).
+14. <a id="ref-14"></a>CEPV. [*Photographe à plein temps*](https://www.cepv.ch/formation/cfc-photographe-apprentissage-ecole-art/). SIYU Romandie. [*Apprentissage*](https://www.siyu-romandie.ch/web.php/17/fr/formation/apprentissage). The SIYU Romandie page confirms the four-year programme and the six-month placement in the final year.
 15. <a id="ref-15"></a>ECAL. [*Bachelor Photography*](https://ecal.ch/en/courses-and-research/bachelor/bachelor-photography/).
 16. <a id="ref-16"></a>ECAL. [*Master Photography*](https://ecal.ch/en/courses-and-research/master/master-photography/).
 17. <a id="ref-17"></a>Centre de la photographie Genève. [*For Photographers*](https://www.centrephotogeneve.ch/pages/photographers) and [*About*](https://www.centrephotogeneve.ch/pages/about).
@@ -170,10 +170,10 @@ The sources below support the chapter's factual and technical discussion. Survey
 21. <a id="ref-21"></a>Images Vevey. [*Information*](https://www.images.ch/en/information/). Biennale, publishing and Grand Prix project support.
 22. <a id="ref-22"></a>Verzasca Foto. [*Festival and Organisational Information*](https://www.verzascafoto.com/). Regional activity and the biennial format announced for 2027.
 23. <a id="ref-23"></a>Swiss Photomonth. [*Information*](https://www.swissphotomonth.ch/information).
-24. <a id="ref-24"></a>SIYU. [*Professional Association*](https://www.siyu.ch/) and [*Statutes, 2024*](https://www.sbf.ch/fileadmin/Content/Dokumente_Recht_public/Statuten_2024/Statuten_CH/Statuten_SIYU_professionelle_fotografie_schweiz_06_2024.pdf).
+24. <a id="ref-24"></a>SIYU. [*Professional Association*](https://www.siyu.ch/), [*Statutes, 2024*](https://www.sbf.ch/fileadmin/Content/Dokumente_Recht_public/Statuten_2024/Statuten_CH/Statuten_SIYU_professionelle_fotografie_schweiz_06_2024.pdf) and [*Tarif*](https://www.siyu.ch/fr/avantages/tarif/). Professional representation and guidance on estimating assignment fees.
 25. <a id="ref-25"></a>Photojournalistes suisses / impressum. [*Association Website*](https://www.photojournalists.ch/).
 26. <a id="ref-26"></a>Natural History Museum, London. [*Wildlife Photographer of the Year: Competition*](https://www.nhm.ac.uk/wildlife-photographer-of-the-year/competition.html).
-27. <a id="ref-27"></a>World Photography Organisation. [*Sony World Photography Awards*](https://www.worldphoto.org/sony-world-photography-awards).
+27. <a id="ref-27"></a>World Photography Organisation. [*Sony World Photography Awards*](https://www.worldphoto.org/sony-world-photography-awards) and [*2027 launch announcement*](https://www.worldphoto.org/blogs/01-06-26/sony-world-photography-awards-2027-have-just-launched). Competition routes and the 2027 name changes.
 28. <a id="ref-28"></a>Swiss Press Award. [*Swiss Press Photo and the Swiss Journalism Prize*](https://swisspressaward.ch/en/).
 
 ### Image sources and credits
