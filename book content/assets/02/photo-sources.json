@@ -1,0 +1,38 @@
+[
+  {
+    "Artist": "Julia Margaret Cameron",
+    "Title": "Julia Jackson",
+    "SourcePage": "https://www.metmuseum.org/art/collection/search/267426",
+    "Sha256": "5AB179876CCF796023CF67630C316910E3986BBCCC3574D6BD9AD86F1286C247",
+    "DownloadedUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT1121.jpg",
+    "Retrieved": "2026-11-30",
+    "File": "cameron-julia-jackson-1867.jpg",
+    "Rights": "Public domain / The Met Open Access",
+    "Changes": "Repository-provided JPEG reproduction; no additional crop, retouching or colour changes.",
+    "Date": "1867"
+  },
+  {
+    "Artist": "Lewis Wickes Hine",
+    "Title": "A little spinner in the Mollahan Mills, Newberry, S.C.",
+    "SourcePage": "https://www.loc.gov/resource/nclc.05382/",
+    "Sha256": "743FEEAA83FB96AF0B5F2F1888BF8D16A690A5038342FF9949293EB5A719C02E",
+    "DownloadedUrl": "https://tile.loc.gov/storage-services/service/pnp/nclc/05300/05382v.jpg",
+    "Retrieved": "2026-11-30",
+    "File": "hine-little-spinner-1908.jpg",
+    "Rights": "Library of Congress: no known restrictions on publication",
+    "Changes": "Repository-provided JPEG reproduction; no additional crop, retouching or colour changes.",
+    "Date": "1908-12-03"
+  },
+  {
+    "Artist": "Anna Atkins",
+    "Title": "Dictyota atomaria",
+    "SourcePage": "https://www.metmuseum.org/art/collection/search/291516",
+    "Sha256": "31105AF27FDA07FC00279B97DCB03DD1523F118B47F62ECC493C831B4F014D26",
+    "DownloadedUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP-17302-022.jpg",
+    "Retrieved": "2026-11-30",
+    "File": "atkins-dictyota-atomaria-ca1853.jpg",
+    "Rights": "Public domain / The Met Open Access",
+    "Changes": "Repository-provided JPEG reproduction; no additional crop, retouching or colour changes.",
+    "Date": "ca. 1853"
+  }
+]
