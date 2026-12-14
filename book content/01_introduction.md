@@ -115,3 +115,5 @@ Sources consulted on 30 November 2026. The table, diagram and exercise are origi
 - Library of Congress. [*Migrant Mother Series of Images*](https://guides.loc.gov/migrant-mother/images). Related views and identification of the unretouched photograph.
 - NASA. [*Apollo 11 Bootprint*](https://science.nasa.gov/resource/apollo-11-bootprint/). Photograph, date and photographer credit.
 - NASA. [*Image: Earthrise*](https://science.nasa.gov/resource/image-earthrise/). Photograph, mission context and credit.
+
+[Back to contents](../CONTENTS.md)

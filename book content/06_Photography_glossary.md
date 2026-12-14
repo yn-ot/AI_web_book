@@ -1871,3 +1871,5 @@ The references support terminology and provide routes to deeper study. Short ent
 17. <a id="ref-17"></a>U.S. National Archives. [*Photographic Prints in the Still Picture Branch*](https://www.archives.gov/research/still-pictures/still-picture-photographic-prints), with Getty Conservation Institute's [*Albumen*](https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/atlas_albumen.pdf). Historical print materials, including salted-paper, albumen and platinum/palladium processes.
 
 For the book's examples of genres, photographic interpretation and professional work, see [Chapter 5 and its references](05_Photography_genres_%26_careers.md#references). For expanded explanations of lenses, exposure controls, camera types and accessories, see [Chapter 3 and its references](03_equipment_%26_settings.md#references).
+
+[Back to contents](../CONTENTS.md)

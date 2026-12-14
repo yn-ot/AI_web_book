@@ -194,3 +194,5 @@ These resources extend the discussion; they were not used as evidence for the ch
 
 - Sontag, Susan. [*On Photography*](https://www.penguin.co.uk/books/7057/on-photography-by-susan-sontag/9780140053975). Essays on the authority of photographs and their relationship to experience, art and public life.
 - Sontag, Susan. [*Regarding the Pain of Others*](https://www.penguin.co.uk/books/54582/regarding-the-pain-of-others-by-susan-sontag/9780141012377). A sustained consideration of images of suffering and the responsibilities of looking.
+
+[Back to contents](../CONTENTS.md)

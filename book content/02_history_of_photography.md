@@ -173,3 +173,5 @@ The three photographs are stored specifically for this chapter, with [source met
 - George Eastman Museum. [*1888 Kodak Camera*](https://collections.eastman.org/objects/560428/1888-kodak-camera). A collection record showing the construction and paper-film capacity of the early camera.
 - University of Maryland, Baltimore County, Center for Art, Design and Visual Culture. [*Seeing Science: Timeline*](https://cadvc.umbc.edu/multimedia-publication/seeing-science/timeline/). A complementary history focused on photography's relationship with scientific observation.
 - Science Museum. (2026). [*How Did We Turn Silver into Selfies? How Photography Became Easy*](https://www.youtube.com/watch?v=C1dc4TKu4ig). A film exploring accessibility through historical processes, instant photography and digital practice.
+
+[Back to contents](../CONTENTS.md)

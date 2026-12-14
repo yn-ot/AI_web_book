@@ -201,3 +201,5 @@ Sources consulted on 21 November 2026. Manufacturer resources explain broadly ap
 - Nikon USA. [*Understanding ISO Sensitivity*](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-iso-sensitivity). ISO settings and image quality.
 - Nikon USA. [*Understanding Maximum Aperture*](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture). Aperture markings and depth of field.
 - Nikon USA. [*Understanding Shutter Speed: Capturing Time in Photography*](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-shutter-speed). Exposure duration and motion.
+
+[Back to contents](../CONTENTS.md)
