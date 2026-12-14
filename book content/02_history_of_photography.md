@@ -22,6 +22,8 @@ These developments established two important possibilities: photography could cr
 
 Dates below distinguish experiments, public announcements and commercial introductions. Adoption took longer and varied between places; new processes often coexisted with older ones.
 
+As you read the timeline, look for what each change made easier: taking a photograph, making copies or sharing it.
+
 ![A vertical timeline with downward arrows and four coloured eras: early photographic processes, wider public access, colour and instant photography, and digital and connected images. The full dates and descriptions follow in the expandable section.](assets/02/photography-history-timeline.png)
 
 *Figure 1 — From light to everyday life. Original timeline for this chapter. Colours distinguish broad themes, not exclusive historical periods; milestones are equally spaced rather than drawn to a time scale. The full timeline below provides descriptions and source references for every milestone.*
@@ -47,7 +49,7 @@ Dates below distinguish experiments, public announcements and commercial introdu
 | **1975** | Steven Sasson builds a self-contained digital-camera prototype at Kodak. | Demonstrated electronic capture and digital recording; it was an experimental device, not a consumer launch. [14](#ref-14) |
 | **1990s** | Professional and consumer digital cameras reach the market. | Kodak's 1991 professional system and 1995 consumer DC40 illustrate the move from prototype to products. [10](#ref-10) |
 | **2000** | Sharp markets the J-SH04 camera phone in Japan. | An early example of combining photography with mobile communication. [15](#ref-15) |
-| **Late 2000s–2010s** | Smartphones and connected photo applications become increasingly important. | Capture, viewing, editing and sharing move onto the same handheld device; the 2007 iPhone is one milestone in this transition. [16](#ref-16) [17](#ref-17) |
+| **Late 2000s–2010s** | The iPhone launches in 2007. In the United States, the share of adults reporting that they owned a smartphone rose from 35% in 2011 to 81% in 2019. [16](#ref-16) [24](#ref-24) | Taking, viewing, editing and sharing photographs could all happen on the same handheld device. [16](#ref-16) [17](#ref-17) |
 
 </details>
 
@@ -69,9 +71,11 @@ The **Brownie**, introduced in **1900** at a price of **one US dollar**, lowered
 
 Colour photography developed gradually. The Autochrome used microscopic coloured starch grains on glass to filter light and form a colour transparency. Its long exposures limited some subjects. Later colour films offered other workflows, while black-and-white photography continued in personal, professional and artistic use. A colour image also needs to be distinguished from a black-and-white photograph coloured by hand. [11](#ref-11)
 
-Instant photography made it possible to see and share a physical result soon after taking it. Digital cameras later allowed photographs to be reviewed on a screen and files to be reused, copied and transmitted without developing film. The cost of another exposure became much lower once equipment and storage were available, making repeated attempts and immediate learning easier. [13](#ref-13) [14](#ref-14)
+**Instant photography** gave you a physical print on the spot. You could see the result soon after taking the photograph and hand the print to someone there. [13](#ref-13)
 
-Camera phones and smartphones joined this process to communication. Instead of carrying a separate camera and transferring images later, users could make and send photographs with one device. Access still depends on income, equipment, connectivity and skills; wider availability has never meant equal access for everyone. [15](#ref-15) [16](#ref-16) [17](#ref-17)
+**Digital cameras with screens** let you check a photograph and try again without developing film. Once you had the equipment and storage, another attempt cost little. You could also copy the same file without making a physical print. [10](#ref-10) [14](#ref-14)
+
+**Camera phones and smartphones** let you take and send a photograph from the same device. You could share what was happening while you were still there. Access still depends on income, equipment, connectivity and skills. [15](#ref-15) [16](#ref-16) [17](#ref-17)
 
 ## How the purposes of photography changed
 
@@ -125,13 +129,15 @@ From botanical prints to electronic imaging, photography has helped people recor
 
 ## Looking at history through photographs
 
+Start with Lewis Hine's photograph of the young spinner (Photograph 2). You can see the child standing between two rows of machinery. The caption tells you where and when Hine made the photograph: Newberry, South Carolina, on 3 December 1908. [22](#ref-22)
+
 **Practice:** Compare an older family or archive photograph with a recent smartphone image. Identify their likely purpose, intended audience and route of circulation. Separate what you can see from what you would need a caption or another source to establish.
 
 Consider how the equipment and process might have affected the occasion: could the photographer review the result immediately, make many attempts or share it at once? Avoid guessing exact settings from appearance alone. The [Equipment & Settings chapter](03_equipment_%26_settings.md) explains the controls; [Photography Genres & Careers](05_Photography_genres_%26_careers.md) develops the different purposes introduced here.
 
 ## References
 
-Sources consulted on 30 November 2026. Museum, archive, university and scientific-society resources provide the historical framework. Manufacturer histories document their own products and are used for specific introductions rather than unqualified claims of priority. The timeline is a selective synthesis, not a complete list of inventions or a claim that adoption occurred everywhere at once.
+Sources consulted on 30 November 2026 unless otherwise noted. Museum, archive, university and scientific-society resources provide the historical framework. Manufacturer histories document their own products and are used for specific introductions rather than unqualified claims of priority. The timeline is a selective synthesis, not a complete list of inventions or a claim that adoption occurred everywhere at once.
 
 1. <a id="ref-1"></a>Harry Ransom Center, University of Texas at Austin. [*The Niépce Heliograph*](https://www.hrc.utexas.edu/niepce-heliograph/). Early experiments, the surviving plate and the institution's 1827 dating.
 2. <a id="ref-2"></a>Harvard Library, Weissman Preservation Center. [*Harvard's History of Photography Timeline*](https://photographpreservationprogram.hsites.harvard.edu/harvards-history-photography-timeline-text-only). Comparative chronology, including the 1826 dating, portrait formats and photographic circulation.
@@ -156,6 +162,7 @@ Sources consulted on 30 November 2026. Museum, archive, university and scientifi
 21. <a id="ref-21"></a>Library of Congress. [*National Child Labor Committee Collection*](https://www.loc.gov/item/2004674308/). Collection record describing Hine's documentary work and publication rights. See also the collection's [rights information](https://hdl.loc.gov/loc.pnp/res.097.hine).
 22. <a id="ref-22"></a>Hine, Lewis Wickes. (1908). [*A Little Spinner in the Mollahan Mills, Newberry, S.C.*](https://www.loc.gov/resource/nclc.05382/). Library of Congress, National Child Labor Committee Collection, nclc.05382. Original caption, date, image and publication-rights information.
 23. <a id="ref-23"></a>Atkins, Anna. (About 1853). [*Dictyota Atomaria*](https://www.metmuseum.org/art/collection/search/291516). The Metropolitan Museum of Art, object 2005.100.557 (19). Cyanotype, date, credit and public-domain status.
+24. <a id="ref-24"></a>Anderson, Monica. (2019). [*Mobile Technology and Home Broadband 2019*](https://www.pewresearch.org/internet/2019/06/13/mobile-technology-and-home-broadband-2019/). Pew Research Center. Survey figures for smartphone ownership among US adults in 2011 and 2019. Consulted on 14 December 2026.
 
 ### Image sources and credits
 
