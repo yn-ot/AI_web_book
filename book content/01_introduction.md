@@ -4,9 +4,7 @@ Photographs help us remember, communicate and notice the world around us. A fami
 
 This book introduces the principles of photography and helps readers connect technical choices with creative intentions. It is open to everyone, with a particular focus on beginners. No previous knowledge or specialist equipment is needed: you can explore the ideas and exercises with a smartphone or any camera you already have.
 
-We are creating this AI-generated web book as part of our bachelor's studies at HEG Geneva. Alongside learning about photography, we want to better understand the principles and possible problems of producing a book with artificial intelligence. The project gives us an opportunity to examine how AI can help organise and explain a subject, and where its output needs checking, correction or further development.
-
-Our aim is to produce an accessible learning resource while reflecting critically on the process behind it. Questions of factual accuracy, reliable references, image attribution and consistency between chapters are part of that work. We hope the book will help readers take their first steps in photography and help us understand the possibilities and limitations of AI-assisted publishing.
+We are creating this web book as part of our bachelor's studies at HEG Geneva. We want to help beginners get started in photography while examining how AI can help us organise and explain the subject, and where we still need to check facts, references, image credits and consistency across chapters.
 
 ## What is photography?
 
@@ -67,6 +65,8 @@ Interpretation: what viewers understand
 
 *Figure 2. From intention to interpretation. Original diagram for this chapter. Viewers bring their own experiences, so their interpretation may differ from your intention.*
 
+Try this with a familiar subject: take one photograph to show where it is, then move closer to capture a detail that matters to you.
+
 ## Photography in everyday life and society
 
 ### Everyday communication and memory
@@ -83,7 +83,7 @@ In **journalism**, photographs make events visible and draw attention to people'
 
 *Figure 3. Dorothea Lange, Migrant Mother, Nipomo, California, March 1936. Florence Owens Thompson and her children. Credit: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-12883. Unretouched version. [Source and related images](https://guides.loc.gov/migrant-mother/images); [no known restrictions on use](https://guides.loc.gov/migrant-mother).*
 
-Lange photographed the family while documenting migratory farm labour for the United States Resettlement Administration. The close portrait concentrates attention on the family; other images in the series reveal more of their surroundings. Comparing them shows how framing changes the information available to viewers. See the [Library of Congress introduction](https://guides.loc.gov/migrant-mother).
+Lange photographed the family while documenting migratory farm labour for the United States Resettlement Administration. The close portrait draws your attention to the family. Open a wider view from the related images linked in the caption and name one detail of the camp that the close portrait leaves out. What does that detail tell you about the family's surroundings? See the [Library of Congress introduction](https://guides.loc.gov/migrant-mother).
 
 ![The blue-and-white Earth above the grey lunar horizon, surrounded by black space.](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/climate/2023/12/August-2013_1920x1200.jpg?fit=clip&w=1200)
 
