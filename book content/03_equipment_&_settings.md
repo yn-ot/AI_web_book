@@ -25,9 +25,9 @@ For the DSLR and mirrorless designs, see [Canon's comparison](https://www.canon.
 
 ### Specifications that matter
 
-**Sensor size** is the sensor's physical area, not its megapixel count. Common formats include Micro Four Thirds (about 17.3 × 13 mm), APS-C (roughly 24 × 16 mm, varying by manufacturer) and full frame (about 36 × 24 mm). Phones and compacts use several smaller formats; some compacts also use APS-C or full-frame sensors. Digital medium format is larger than full frame, with dimensions varying by system.
+**Sensor size** is the sensor's physical area, not its megapixel count. Common formats include Micro Four Thirds (about 17.3 × 13 mm), APS-C (commonly about 22 × 15 mm to 24 × 16 mm, depending on the system) and full frame (about 36 × 24 mm). Phones and compacts use several smaller formats; some compacts also use APS-C or full-frame sensors. Digital medium format is larger than full frame, with dimensions varying by system.
 
-Larger sensors can offer advantages in low light and allow shallower depth of field at the same framing and f-number. Smaller formats can support lighter systems. Results also depend on sensor technology, the lens and technique. **Resolution**, expressed in megapixels (millions of pixels), affects potential detail, cropping and print size. More megapixels also mean larger files; they cannot repair missed focus or motion blur. See [Hasselblad's sensor-size explanation](https://store-na.hasselblad.com/blogs/camera-basics/camera-sensor-sizes-explained).
+Larger sensors can offer advantages in low light and allow shallower depth of field at the same framing and f-number. Smaller formats can support lighter systems. Results also depend on sensor technology, the lens and technique. **Resolution**, expressed in megapixels (millions of pixels), affects potential detail, cropping and print size. At comparable bit depth, format and compression settings, a higher pixel count generally produces a larger file. Extra pixels cannot recover detail lost to missed focus or motion blur. See [Adobe’s explanation of file size](https://helpx.adobe.com/au/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/file-size.html). See [Hasselblad's sensor-size explanation](https://store-na.hasselblad.com/blogs/camera-basics/camera-sensor-sizes-explained).
 
 Other specifications help answer practical questions:
 
@@ -55,7 +55,7 @@ A photographic lens gathers light and forms a focused image on the sensor or fil
 
 A **prime** has one focal length; a **zoom** offers a range. Primes often offer a wide maximum aperture in a compact package. Zooms make it easy to change framing without changing lenses. Macro capability is a separate feature: a telephoto lens does not necessarily focus close enough for life-size photographs. See [Nikon's focal-length guide](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-focal-length?generate=pdf).
 
-Sensor size also affects the view. Multiply focal length by the camera's **crop factor** to compare its angle of view with full frame: a 35 mm lens on a 1.6× APS-C camera gives a view similar to 56 mm on full frame. The lens remains a 35 mm lens. This comparison does not change its marked aperture or turn it into a different lens. See [Canon's explanation of crop factor](https://www.canon.ca/en/Articles/2023/Full-Frame-Camera-Benefits).
+Sensor size also affects the view. To use full frame as a reference, divide the full-frame diagonal by the camera’s sensor diagonal. Multiply the lens’s focal length by that **crop factor** to compare its angle of view with full frame. For example, a 35 mm lens on a 1.6× APS-C camera gives a view similar to 56 mm on full frame. The lens remains a 35 mm lens. This comparison does not change its marked aperture or turn it into a different lens. Compare [Canon’s APS-C example](https://www.canon.ca/en/Articles/2023/Full-Frame-Camera-Benefits) with [Nikon’s DX and FX formats](https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/the-dx-and-fx-formats).
 
 ### Parts and features of a lens
 
@@ -103,7 +103,7 @@ Aperture is expressed as an **f-number**, such as f/2.8, f/5.6 or f/11. A lower 
 
 Very small openings, such as f/22, can soften fine detail through **diffraction**, so the largest f-number is not automatically the sharpest choice. See [Georgia State University's explanation](https://www.hyperphysics.phy-astr.gsu.edu/hbase/phyopt/diflim.html).
 
-Many phone lenses have a fixed physical aperture. A portrait-mode “aperture” slider may change simulated background blur instead.
+Some smartphone lenses have a fixed physical aperture. A portrait-mode “aperture” slider may change simulated background blur instead.
 
 ### Shutter speed: time and movement
 
@@ -122,7 +122,7 @@ Blur can come from **camera shake**, **subject movement** or **missed focus**. A
 
 ### ISO: brightness and image quality
 
-Digital ISO describes the camera's exposure index and associated signal handling. Raising it generally makes the image brighter at the same aperture and shutter speed; it does **not** gather more light. ISO 800 produces roughly twice the brightness of ISO 400 under otherwise identical conditions.
+Digital ISO describes the camera's exposure index and associated signal handling. Increasing ISO from 400 to 800 raises the setting by one stop. At the same aperture and shutter speed, the rendered image generally gets brighter while the sensor receives the same amount of light. The visible change also depends on how the camera processes the image. See [Sony’s explanation of ISO sensitivity](https://www.sony.com/electronics/support/articles/00267930).
 
 Low ISO settings are useful when there is enough light or a stationary scene allows a longer exposure. Higher settings help maintain a fast shutter in dim light. Such photographs often show more **noise**—visible speckles or grain-like texture—and less flexibility in very bright areas. Much of the noise comes from capturing less light, rather than ISO alone.
 

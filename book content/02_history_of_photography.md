@@ -36,7 +36,7 @@ Dates below distinguish experiments, public announcements and commercial introdu
 | **1839** | Daguerreotype publicly announced. | Made detailed, permanent camera images available through a practical photographic process. [3](#ref-3) |
 | **1841** | Talbot patents the calotype. | A paper negative could produce multiple positive prints. [4](#ref-4) |
 | **1843** | Anna Atkins begins publishing *Photographs of British Algae*. | Demonstrated photography's potential for scientific illustration and books. [5](#ref-5) |
-| **1851** | Frederick Scott Archer introduces wet-collodion photography. | Glass negatives combined fine detail with the ability to make multiple prints. [6](#ref-6) |
+| **1851** | Frederick Scott Archer publishes detailed instructions for the wet-collodion process. | Glass negatives combined fine detail with the ability to make multiple prints. [6](#ref-6) [24](#ref-24) |
 | **1861** | James Clerk Maxwell demonstrates three-colour photography using photographs by Thomas Sutton. | Showed a principle for reproducing colour, well before a convenient consumer process existed. [7](#ref-7) |
 | **1870s–1880s** | Gelatin dry plates develop from work including Richard Leach Maddox's 1871 proposal. | Prepared plates reduced the need to sensitise and process every plate immediately beside the camera. [6](#ref-6) [8](#ref-8) |
 | **1888–1900** | Kodak camera in 1888; transparent roll film in 1889; Brownie in 1900. | Simpler operation, processing services and cheaper cameras widened amateur participation. [9](#ref-9) [10](#ref-10) |
@@ -44,7 +44,7 @@ Dates below distinguish experiments, public announcements and commercial introdu
 | **1925** | Leica I enters serial production. | Helped establish compact 35 mm photography for mobile, everyday work. [12](#ref-12) |
 | **1935–1936** | Kodachrome launches in 1935, followed by its 35 mm still-photography format in 1936. | Expanded practical colour-slide photography; the initial product was motion-picture film. [10](#ref-10) |
 | **1947–1948** | Edwin Land demonstrates instant photography in 1947; the first Polaroid Land camera goes on sale in 1948. | Greatly shortened the wait between exposure and a finished physical photograph. [13](#ref-13) |
-| **1975** | Steven Sasson builds a self-contained digital-camera prototype at Kodak. | Demonstrated electronic capture and digital recording; it was an experimental device, not a consumer launch. [14](#ref-14) |
+| **1975** | Steven Sasson builds a digital-camera prototype at Kodak. | The prototype captured images and recorded them to cassette. Playback required a separate device. [14](#ref-14) |
 | **1990s** | Professional and consumer digital cameras reach the market. | Kodak's 1991 professional system and 1995 consumer DC40 illustrate the move from prototype to products. [10](#ref-10) |
 | **2000** | Sharp markets the J-SH04 camera phone in Japan. | An early example of combining photography with mobile communication. [15](#ref-15) |
 | **Late 2000s–2010s** | Smartphones and connected photo applications become increasingly important. | Capture, viewing, editing and sharing move onto the same handheld device; the 2007 iPhone is one milestone in this transition. [16](#ref-16) [17](#ref-17) |
@@ -146,7 +146,7 @@ Sources consulted on 30 November 2026. Museum, archive, university and scientifi
 11. <a id="ref-11"></a>National Science and Media Museum. (2009). [*History of the Autochrome: The Dawn of Colour Photography*](https://blog.scienceandmediamuseum.org.uk/autochromes-the-dawn-of-colour-photography/). Commercial production in 1907, colour-screen method and exposure limitations.
 12. <a id="ref-12"></a>Leica Camera. [*The History of the Leica I*](https://leica-camera.com/en-int/photography/100-years/the-history-of-the-leica-I). The 1925 introduction and compact 35 mm photography.
 13. <a id="ref-13"></a>American Chemical Society. [*Edwin Land and Instant Photography*](https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html). Demonstration in 1947 and commercial introduction in 1948.
-14. <a id="ref-14"></a>Rensselaer Polytechnic Institute. [*Steven J. Sasson*](https://ecse.rpi.edu/about/hall-of-fame/steven-j-sasson). The 1975 Kodak digital-camera prototype.
+14. <a id="ref-14"></a>Rensselaer Polytechnic Institute. [*Steven J. Sasson*](https://ecse.rpi.edu/about/hall-of-fame/steven-j-sasson). The 1975 Kodak digital-camera prototype. See also the [electronic still-camera patent by Gareth A. Lloyd and Steven J. Sasson](https://patents.google.com/patent/US4131919A/en) for cassette recording and separate playback.
 15. <a id="ref-15"></a>Sharp Corporation. [*Chronology: 2000–2001*](https://global.sharp/corporate/info/his/chronology/2000/index.html). J-SH04 camera-phone introduction; cited as an early example rather than an uncontested worldwide first.
 16. <a id="ref-16"></a>Apple. (2007). [*Apple Reinvents the Phone with iPhone*](https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/). Contemporary announcement documenting a camera, photo management and internet functions in one device.
 17. <a id="ref-17"></a>van Dijck, José. (2008). [*Digital Photography: Communication, Identity, Memory*](https://research-portal.uu.nl/en/publications/digital-photography-communication-identity-memory/). *Visual Communication*, 7(1), 57–76. Research on digital photography's changing roles in communication, identity and memory; university record and abstract, DOI: 10.1177/1470357207084865.
@@ -160,6 +160,8 @@ Sources consulted on 30 November 2026. Museum, archive, university and scientifi
 ### Image sources and credits
 
 The three photographs are stored specifically for this chapter, with [source metadata and download records](assets/02/photo-sources.json). The museum and library reproductions are used without additional cropping, retouching or colour changes. The timeline is an original explanatory graphic based on the cited chronology. Caption observations describe visible features or offer a reading of the image; they do not establish undocumented camera settings.
+
+24. <a id="ref-24"></a>National Science and Media Museum. [*Frederick Scott Archer, inventor of the wet-collodion process*](https://blog.scienceandmediamuseum.org.uk/photography-a-z-frederick-scott-archer-wet-collodion-process/). Archer’s publication of the process in *The Chemist* in 1851.
 
 ## Further Reading
 

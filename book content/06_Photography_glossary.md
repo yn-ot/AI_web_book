@@ -82,7 +82,7 @@ A mode in which you choose aperture and the camera chooses shutter speed; Auto I
 <a id="g-aps-c"></a>
 ### APS-C
 
-A family of sensor sizes smaller than full frame, commonly around 24 × 16 mm, with dimensions varying by system. Many have a crop factor near 1.5× or 1.6×. **Example:** a 50 mm lens on a 1.5× body gives approximately the angle of view of 75 mm on full frame. **See also:** [sensor size](#g-sensor-size), [equivalent focal length](#g-equivalent-focal-length).
+A family of sensor sizes smaller than full frame, commonly about 22 × 15 mm to 24 × 16 mm, depending on the system. Many have a crop factor near 1.5× or 1.6×. **Example:** a 50 mm lens on a 1.5× body gives approximately the angle of view of 75 mm on full frame. **See also:** [sensor size](#g-sensor-size), [equivalent focal length](#g-equivalent-focal-length).
 
 <a id="g-architectural-photography"></a>
 ### Architectural photography
@@ -291,7 +291,7 @@ Values reaching a recording or output limit so differences are lost. Highlight c
 <a id="g-close-up"></a>
 ### Close-up
 
-A photograph made near enough to show a subject or detail prominently. It does not specify a particular reproduction ratio. **Example:** filling the frame with a flower may be close-up work without reaching 1:1 magnification. **See also:** [macro photography](#g-macro-photography), [reproduction ratio](#g-reproduction-ratio), [minimum focusing distance](#g-minimum-focusing-distance).
+A photograph framed tightly to show a subject or detail prominently. Subject distance and reproduction ratio can vary. **Example:** filling the frame with a flower may be close-up work without reaching 1:1 magnification. **See also:** [macro photography](#g-macro-photography), [reproduction ratio](#g-reproduction-ratio), [minimum focusing distance](#g-minimum-focusing-distance).
 
 <a id="g-cmyk"></a>
 ### CMYK
@@ -316,7 +316,7 @@ A defined system for representing colours numerically. The same RGB numbers can 
 <a id="g-colour-temperature"></a>
 ### Colour temperature / correlated colour temperature (CCT)
 
-A description, in kelvin (K), of a light's colour along or near a reference heating sequence. Lower values appear warmer; higher values bluer. It does not describe a lamp's complete spectrum. **Example:** a 3000 K lamp looks warmer than 6500 K daylight illumination. **See also:** [white balance](#g-white-balance), [tint](#g-tint), [mixed lighting](#g-mixed-lighting).
+Colour temperature is the temperature, in kelvin (K), of a blackbody radiator with the same chromaticity as the light. Correlated colour temperature (CCT) uses the closest blackbody chromaticity in the CIE’s specified colour space. Lower values usually look warmer and higher values bluer. Neither value describes a lamp’s complete spectrum. [CIE definitions of colour temperature](https://cie.co.at/eilv/231) and [correlated colour temperature](https://www.cie.co.at/eilvterm/17-23-068). **Example:** a 3000 K lamp looks warmer than 6500 K daylight illumination. **See also:** [white balance](#g-white-balance), [tint](#g-tint), [mixed lighting](#g-mixed-lighting).
 
 <a id="g-commercial-photography"></a>
 ### Commercial photography
@@ -401,7 +401,7 @@ Selecting a smaller part of an image or recording area. Cropping changes framing
 <a id="g-crop-factor"></a>
 ### Crop factor
 
-The ratio between a reference format's diagonal and another format's diagonal, commonly using full frame as the reference. It helps compare angles of view without changing a lens's physical focal length. **Example:** 35 mm × 1.6 gives a 56 mm full-frame-equivalent view. **See also:** [equivalent focal length](#g-equivalent-focal-length), [APS-C](#g-aps-c). **In the book:** [Chapter 3 — Focal length and lens types](03_equipment_%26_settings.md#focal-length-and-lens-types).
+The reference format’s diagonal divided by the diagonal of the format being compared. Full frame is the usual reference. It helps compare angles of view without changing a lens's physical focal length. **Example:** 35 mm × 1.6 gives a 56 mm full-frame-equivalent view. **See also:** [equivalent focal length](#g-equivalent-focal-length), [APS-C](#g-aps-c). **In the book:** [Chapter 3 — Focal length and lens types](03_equipment_%26_settings.md#focal-length-and-lens-types).
 
 <a id="g-culling"></a>
 ### Culling / picture selection
@@ -423,7 +423,7 @@ An iron-based photographic process producing a Prussian-blue image, commonly by 
 <a id="g-daguerreotype"></a>
 ### Daguerreotype
 
-An early process producing a unique image on a silver-coated metal plate. Its reflective surface changes appearance with viewing angle. **Example:** a small cased portrait has no separate negative from which ordinary duplicate prints were made. **See also:** [negative](#g-negative), [wet-plate collodion](#g-wet-plate-collodion), [archival](#g-archival). **In the book:** [Chapter 2 — Unique images and reproducible negatives](02_history_of_photography.md#two-approaches-a-unique-image-and-a-reproducible-negative).
+An early photographic process producing a unique direct-positive image on a silver-plated copper plate. Its reflective surface changes appearance with viewing angle. **Example:** a small cased portrait has no separate negative from which ordinary duplicate prints were made. **See also:** [negative](#g-negative), [wet-plate collodion](#g-wet-plate-collodion), [archival](#g-archival). **In the book:** [Chapter 2 — Unique images and reproducible negatives](02_history_of_photography.md#two-approaches-a-unique-image-and-a-reproducible-negative).
 
 <a id="g-darkroom"></a>
 ### Darkroom
@@ -463,7 +463,7 @@ Chemical processing that makes a film or paper's latent image visible. In digita
 <a id="g-diffraction"></a>
 ### Diffraction
 
-The spreading of light associated with its wave behaviour. In photography, small apertures broaden the image of a point and can reduce fine detail even at accurate focus. **Example:** f/22 gives more depth of field but less crisp fine texture than f/8. **See also:** [aperture](#g-aperture), [sharpness](#g-sharpness), [focus stacking](#g-focus-stacking).
+The spreading of light associated with its wave behaviour. In photography, small apertures broaden the image of a point and can reduce fine detail even at accurate focus. **Example:** With the same lens and focus distance, f/22 can provide greater depth of field than f/8, but diffraction may soften fine detail in areas already in focus. **See also:** [aperture](#g-aperture), [sharpness](#g-sharpness), [focus stacking](#g-focus-stacking).
 
 <a id="g-diffuser"></a>
 ### Diffuser
@@ -1148,7 +1148,7 @@ Combining two or more exposures into one frame, in camera or through processing.
 <a id="g-negative"></a>
 ### Negative / positive / transparency
 
-A negative reverses the scene's tonal relationships; colour negatives also use complementary colour relationships. A positive shows corresponding relationships. A transparency is a positive intended for transmitted-light viewing. **Example:** print a black-and-white negative so dense film areas become light paper tones. **See also:** [development](#g-development), [slide film](#g-slide-film), [contact sheet](#g-contact-sheet), [calotype](#g-calotype). **In the book:** [Chapter 2 — Negative and positive images](02_history_of_photography.md#two-approaches-a-unique-image-and-a-reproducible-negative).
+A negative reverses the scene's tonal relationships; colour negatives also use complementary colour relationships. A positive shows corresponding relationships. A positive transparency, such as a slide, is intended for viewing by transmitted light. **Example:** print a black-and-white negative so dense film areas become light paper tones. **See also:** [development](#g-development), [slide film](#g-slide-film), [contact sheet](#g-contact-sheet), [calotype](#g-calotype). **In the book:** [Chapter 2 — Negative and positive images](02_history_of_photography.md#two-approaches-a-unique-image-and-a-reproducible-negative).
 
 <a id="g-negative-fill"></a>
 ### Negative fill

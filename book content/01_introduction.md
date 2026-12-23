@@ -81,7 +81,7 @@ In **journalism**, photographs make events visible and draw attention to people'
 
 ![Black-and-white portrait of Florence Owens Thompson with one hand against her face, two children turned towards her shoulders and a baby in her lap.](https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12883v.jpg)
 
-*Figure 3. Dorothea Lange, Migrant Mother, Nipomo, California, March 1936. Florence Owens Thompson and her children. Credit: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-12883. Unretouched version. [Source and related images](https://guides.loc.gov/migrant-mother/images); [no known restrictions on use](https://guides.loc.gov/migrant-mother).*
+*Figure 3. Dorothea Lange, Migrant Mother, Nipomo, California, March 1936. Florence Owens Thompson and her children. Credit: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-12883. Digitised from an unretouched print, with the thumb visible at the lower right. [Source and related images](https://guides.loc.gov/migrant-mother/images); [no known restrictions on use](https://guides.loc.gov/migrant-mother).*
 
 Lange photographed the family while documenting migratory farm labour for the United States Resettlement Administration. The close portrait concentrates attention on the family; other images in the series reveal more of their surroundings. Comparing them shows how framing changes the information available to viewers. See the [Library of Congress introduction](https://guides.loc.gov/migrant-mother).
 
