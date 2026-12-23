@@ -50,6 +50,14 @@ Use NOT REVIEWED for deferred, skipped, or blocked checks and record why. If ext
 
 Check recurring figures, dates, names, definitions, credits, and technical explanations in context. Give the linked IDs and both locations. Explain whether the passages agree, conflict, or require wording that clarifies scope. Use evidence to determine the accurate formulation. If the discrepancy is unresolved, state what would settle it.
 
+## Resolve findings and hand off for publication
+
+Investigate substantive findings autonomously within the requested scope. Check primary sources, resolve differences in scope or wording, and prepare a supported correction. When draft editing is authorized, apply the correction to the draft and verify the resulting diff.
+
+If a targeted search leaves a material evidence gap, record what was checked, what would resolve the claim, and the safest wording the evidence supports. Continue reviewing the other claims. Ask for input only when an essential source or editorial decision requires the user's involvement.
+
+Before publication, present the version proposed for release, summarize the substantive changes, and flag unresolved claims. Publish or push the reviewed material only with explicit human authorization covering that version and destination.
+
 ## Report and revise
 
 Start with the version, scope, and coverage. Reconcile both equations.
