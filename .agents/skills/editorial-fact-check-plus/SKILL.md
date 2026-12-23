@@ -28,6 +28,10 @@ For large documents or staged requests, work in blocks with explicit section or 
 
 After each block, update the register with the completed range, added or revised verdicts, open claims, and next block. Report both block and cumulative totals. When a block is interrupted, record the last reviewed location and give each inventoried, deferred claim a reason. Keep sections awaiting inventory separately visible.
 
+When the request covers multiple blocks, proceed to the next in-scope block automatically after saving the checkpoint and reconciling coverage totals. Use the requested order. Start each block from the latest register and preserve existing claim IDs.
+
+Stop at the requested boundary, when the user asks to pause, or when a blocker prevents further meaningful work within scope. If an individual claim cannot be resolved, record its status and evidence gap, then continue with the other claims. If the run is interrupted, record the next claim ID or section so the review can resume from the checkpoint.
+
 ## Verify factual claims
 
 Prioritize consequential or error-prone claims, including figures, dates, quotations, attributions, rights, and priority claims. Prefer primary sources that directly support the assertion. Record the applicable edition or evidence date for facts that can change. Share citations only when the evidence supports each linked assertion.
