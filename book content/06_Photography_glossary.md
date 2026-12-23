@@ -999,7 +999,7 @@ Permission to use a photograph under specified terms, which may define medium, p
 <a id="g-lighting-ratio"></a>
 ### Lighting ratio
 
-A comparison of illumination or exposure between sources or subject areas. State what is compared, since conventions differ. **Example:** the lit cheek measures two stops above the shadow cheek, a 4:1 illumination ratio between those readings. **See also:** [key light](#g-key-light), [fill light](#g-fill-light), [stop](#g-stop).
+A comparison of illumination or exposure between sources or subject areas. State what is compared, since conventions differ. **Example:** if an incident-light reading at the lit cheek is two stops higher than one at the shadowed cheek, the measured illuminance ratio is 4:1. Reflected-light readings also depend on how much light each area reflects. **See also:** [key light](#g-key-light), [fill light](#g-fill-light), [stop](#g-stop).
 
 <a id="g-light-meter"></a>
 ### Light meter
@@ -1034,7 +1034,7 @@ Lossless compression permits exact reconstruction of the encoded data; lossy com
 <a id="g-luminance"></a>
 ### Luminance / lightness
 
-Luminance is a measurable light quantity weighted for human visual sensitivity. Lightness describes perceived brightness relative to a reference white; editing tools use related models. **Example:** lighten blue sky in a monochrome conversion without treating all hues identically. **See also:** [hue](#g-hue), [saturation](#g-saturation), [tone](#g-tone).
+Luminance is luminous intensity per unit of projected area in a specified direction. Lightness describes perceived brightness relative to a reference white; editing tools use related models. **Example:** lighten blue sky in a monochrome conversion without treating all hues identically. **See also:** [hue](#g-hue), [saturation](#g-saturation), [tone](#g-tone).
 
 ## M
 
@@ -1685,7 +1685,7 @@ In many RAW editors, the green–magenta component of white-balance adjustment, 
 <a id="g-tone"></a>
 ### Tone / tonal range
 
-Tone describes relative lightness or darkness; tonal range is the span and distribution of tones in an image. Tonality also includes their transitions. **Example:** retain gentle midtone differences in a misty scene instead of forcing deep blacks. **See also:** [contrast](#g-contrast), [highlights](#g-highlights), [curves](#g-curves).
+Tone describes relative lightness or darkness. Tonal range is the span from the darkest to the lightest tone in an image. A histogram shows how values are distributed within that range. Tonality also includes the transitions between tones. **Example:** retain gentle midtone differences in a misty scene instead of forcing deep blacks. **See also:** [contrast](#g-contrast), [highlights](#g-highlights), [curves](#g-curves).
 
 <a id="g-tone-mapping"></a>
 ### Tone mapping
@@ -1901,10 +1901,10 @@ The references support terminology and provide routes to deeper study. Short ent
 
 1. <a id="ref-1"></a>Nikon. [*Photography Glossary*](https://www.nikonusa.com/learn-and-explore/photography-glossary). Broad terminology inventory for cameras, optics, focus and flash. Manufacturer-specific names are treated as such; definitions here distinguish general principles from product features.
 2. <a id="ref-2"></a>Adobe. [*A guide to basic photography terms*](https://www.adobe.com/creativecloud/photography/discover/photography-terms.html). Accessible introductory vocabulary and links to explanations of photographic techniques and processing.
-3. <a id="ref-3"></a>Cambridge in Colour. [*Understanding Depth of Field in Photography*](https://www.cambridgeincolour.com/tutorials/depth-of-field.htm) and [*Understanding Your Camera's Hyperfocal Distance*](https://cdn.cambridgeincolour.com/tutorials/hyperfocal-distance.htm). Depth-of-field assumptions, acceptable sharpness and hyperfocal-distance limitations. The main site restricted automated access during preparation; the indexed depth-of-field material and accessible CDN version of the hyperfocal tutorial were used for checking these concepts.
+3. <a id="ref-3"></a>Cambridge in Colour. [*Understanding Depth of Field in Photography*](https://cdn.cambridgeincolour.com/tutorials/depth-of-field.htm) and [*Understanding Your Camera's Hyperfocal Distance*](https://cdn.cambridgeincolour.com/tutorials/hyperfocal-distance.htm). Depth-of-field assumptions, acceptable sharpness and hyperfocal-distance limitations.
 4. <a id="ref-4"></a>Way, Cynthia, for the International Center of Photography. (2006). [*Focus on Photography: A Curriculum Guide*, Part I](https://www.icp.org/sites/default/files/icp_curriculum_guide_part1_0.pdf). Photographic language, composition, content, interpretation and project development. Its visual-literacy material remains useful independently of later equipment developments.
 5. <a id="ref-5"></a>J. Paul Getty Museum. [*Exploring Photographs, Lesson 2*](https://www.getty.edu/education/for_teachers/curricula/exploring_photographs/lesson02.html). Looking at composition through the elements of art and principles of design.
-6. <a id="ref-6"></a>Profoto. [*Remotes: Quick guide — remote terms explained*](https://www.profoto.com/de/en/still-photography/experience/remotes). TTL, high-speed sync, channels and groups. Product-specific compatibility claims are not generalised to all flash systems.
+6. <a id="ref-6"></a>Profoto. [*Remotes and Triggers*, “Lighting terms explained”](https://www.profoto.com/de/en/still-photography/experience/remotes). TTL, high-speed sync, channels and groups. Product-specific compatibility claims are not generalised to all flash systems.
 7. <a id="ref-7"></a>International Color Consortium. (December 2004). [*White Paper #5: Glossary of Terms*](https://archive.color.org/files/ICC_white_paper5glossary.pdf), with the [ICC FAQs](https://www.color.org/faqs/). Colour representation, management, measurement and profiles. The glossary is an older foundational reference, rather than documentation for current editing-software controls.
 8. <a id="ref-8"></a>ILFORD Photo. [*Beginner's Guide*](https://www.ilfordphoto.com/beginners-guide/), [*Beginners Guide to Processing Film*](https://www.ilfordphoto.com/beginners-guide-processing-film/) and [*Film FAQs*](https://www.ilfordphoto.com/faqs/ilford-film-faqs/). Film, processing, grain and analogue workflow; specific processing instructions remain material-dependent.
 9. <a id="ref-9"></a>Getty Conservation Institute. [*Photographic Processes Research*](https://www.getty.edu/projects/photographic-processes-research/) and its linked *Atlas of Analytical Signatures of Photographic Processes*. Historical processes, materials and identification. These entries explain vocabulary rather than supply chemical recipes or conservation procedures.
